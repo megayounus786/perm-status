@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-30T15:14:08-05:00",
+  "updatedAt": "2026-11-30T18:13:54-05:00",
   "backlog": {
-    "total": 74202,
+    "total": 74143,
     "onHold": 2129,
     "startOfMonth": 80970,
     "thisMonth": {
       "name": "Nov 2026",
-      "processed": 14451,
+      "processed": 14510,
       "intake": 7683,
       "onHold": 0,
       "other": 0,
-      "decided": 14451
+      "decided": 14510
     },
     "lastMonth": {
       "name": "Oct 2026",
@@ -27,25 +27,25 @@
     "certified": 275,
     "rfi": 287,
     "denied": 310,
-    "trend90Day": -63,
+    "trend90Day": -62,
     "windowDays": 30,
-    "sampleSize": 14554,
+    "sampleSize": 14537,
     "samples": {
-      "certified": 13521,
-      "rfi": 633,
-      "denied": 400
+      "certified": 13500,
+      "rfi": 636,
+      "denied": 401
     }
   },
   "today": {
-    "total": 449,
-    "certified": 395,
-    "rfi": 35,
-    "denied": 17,
+    "total": 508,
+    "certified": 448,
+    "rfi": 38,
+    "denied": 20,
     "withdrawn": 2,
     "stillUpdating": false,
     "onHold": 0,
     "other": 0,
-    "decided": 449,
+    "decided": 508,
     "yesterday": {
       "total": 197,
       "certified": 188,
@@ -58,16 +58,16 @@
     }
   },
   "dol": {
-    "label": "Mar '26",
-    "monthFull": "March",
-    "day": 63,
+    "label": "Apr '26",
+    "monthFull": "April",
+    "day": 3,
     "daysInMonth": 100,
-    "estFinish": "Dec 10",
-    "movementPerWeek": 8.1,
-    "casesRemaining": 2194,
-    "casesOnHold": 160,
-    "latestLetter": "W",
-    "pctProcessed": 63
+    "estFinish": "Jul 15",
+    "movementPerWeek": 0.9,
+    "casesRemaining": 7061,
+    "casesOnHold": 9,
+    "latestLetter": "I",
+    "pctProcessed": 3
   },
   "timeline": [
     {
@@ -243,16 +243,16 @@
       "label": "Dec '25",
       "total": 15334,
       "certified": 13361,
-      "review": 316,
+      "review": 312,
       "withdrawn": 581,
-      "denied": 256,
-      "rfi": 533,
+      "denied": 259,
+      "rfi": 534,
       "status": "done",
       "processedPct": 92.3,
       "onHold": 286,
       "other": 1,
-      "todayProcessed": 1,
-      "todayDecisions": 1
+      "todayProcessed": 5,
+      "todayDecisions": 5
     },
     {
       "label": "Jan '26",
@@ -287,32 +287,34 @@
     {
       "label": "Mar '26",
       "total": 7128,
-      "certified": 4285,
-      "review": 2194,
+      "certified": 4337,
+      "review": 2140,
       "withdrawn": 264,
       "denied": 34,
-      "rfi": 190,
-      "status": "active",
-      "processedPct": 63.3,
+      "rfi": 192,
+      "status": "processing",
+      "processedPct": 64.0,
       "onHold": 160,
       "other": 1,
-      "dolDay": 63,
-      "dolDays": 100,
-      "todayProcessed": 422,
-      "todayDecisions": 422
+      "todayProcessed": 476,
+      "todayDecisions": 476
     },
     {
       "label": "Apr '26",
       "total": 7555,
-      "certified": 0,
-      "review": 7251,
+      "certified": 182,
+      "review": 7061,
       "withdrawn": 291,
-      "denied": 0,
-      "rfi": 0,
-      "status": "pending",
-      "processedPct": 0,
+      "denied": 7,
+      "rfi": 1,
+      "status": "active",
+      "processedPct": 2.5,
       "onHold": 9,
-      "other": 4
+      "other": 4,
+      "dolDay": 3,
+      "dolDays": 100,
+      "todayProcessed": 2,
+      "todayDecisions": 2
     },
     {
       "label": "May '26",
@@ -730,14 +732,14 @@
     },
     {
       "date": "2026-11-30",
-      "total": 449,
-      "certified": 395,
-      "rfi": 35,
-      "denied": 17,
+      "total": 508,
+      "certified": 448,
+      "rfi": 38,
+      "denied": 20,
       "withdrawn": 2,
       "onHold": 0,
       "other": 0,
-      "decided": 449
+      "decided": 508
     }
   ],
   "rateWeeks": [
@@ -864,14 +866,14 @@
     },
     {
       "weekStart": "2026-11-30",
-      "total": 449,
-      "certified": 395,
-      "rfi": 35,
-      "denied": 17,
+      "total": 508,
+      "certified": 448,
+      "rfi": 38,
+      "denied": 20,
       "withdrawn": 2,
       "onHold": 0,
       "other": 0,
-      "decided": 449,
+      "decided": 508,
       "partial": true
     }
   ],
@@ -885,119 +887,32 @@
   "statusDistribution": [
     {
       "tabKey": "active",
-      "tabLabel": "Feb",
-      "subtitle": "February 2026 filings \u00b7 5,198 total",
-      "certified": 4250,
-      "review": 468,
-      "withdrawn": 225,
-      "rfi": 173,
-      "denied": 82,
-      "onHold": 407,
-      "other": 2
-    },
-    {
-      "tabKey": "next",
       "tabLabel": "Mar",
       "subtitle": "March 2026 filings \u00b7 6,967 total",
-      "certified": 4285,
-      "review": 2194,
+      "certified": 4337,
+      "review": 2140,
       "withdrawn": 264,
-      "rfi": 190,
+      "rfi": 192,
       "denied": 34,
       "onHold": 160,
       "other": 1
+    },
+    {
+      "tabKey": "next",
+      "tabLabel": "Apr",
+      "subtitle": "April 2026 filings \u00b7 7,542 total",
+      "certified": 182,
+      "review": 7061,
+      "withdrawn": 291,
+      "rfi": 1,
+      "denied": 7,
+      "onHold": 9,
+      "other": 4
     }
   ],
   "employers": [
     {
       "tabKey": "active",
-      "tabLabel": "Feb '26",
-      "subtitle": "February 2026",
-      "list": [
-        {
-          "name": "Cognizant Technology Solutions US Corporation",
-          "count": 393
-        },
-        {
-          "name": "OneCruit LLC",
-          "count": 100
-        },
-        {
-          "name": "JKS&K, Inc.",
-          "count": 83
-        },
-        {
-          "name": "Hexaware Technologies, Inc.",
-          "count": 83
-        },
-        {
-          "name": "Upshift Work LLC",
-          "count": 69
-        },
-        {
-          "name": "LGS Staffing LLC (f/k/a Labor Guys, LLC)",
-          "count": 53
-        },
-        {
-          "name": "Goodhouse AI INC",
-          "count": 43
-        },
-        {
-          "name": "Case Farms Processing, Inc",
-          "count": 41
-        },
-        {
-          "name": "Advanced Micro Devices, Inc.",
-          "count": 39
-        },
-        {
-          "name": "COMPUNNEL SOFTWARE GROUP INC.",
-          "count": 35
-        },
-        {
-          "name": "ByteDance Inc.",
-          "count": 34
-        },
-        {
-          "name": "Amazon.com Services LLC",
-          "count": 33
-        },
-        {
-          "name": "Amazon Web Services, Inc.",
-          "count": 33
-        },
-        {
-          "name": "By the Sea Resorts, Inc.",
-          "count": 32
-        },
-        {
-          "name": "SPACE COAST SERVICES MANAGEMENT, INC.",
-          "count": 31
-        },
-        {
-          "name": "BeaconFire Staffing Solutions Inc",
-          "count": 31
-        },
-        {
-          "name": "NATURE'S WAY FARMS, LLC",
-          "count": 30
-        },
-        {
-          "name": "CitiusTech Inc.",
-          "count": 28
-        },
-        {
-          "name": "Metromont LLC",
-          "count": 22
-        },
-        {
-          "name": "Ernst & Young U.S. LLP",
-          "count": 22
-        }
-      ]
-    },
-    {
-      "tabKey": "next",
       "tabLabel": "Mar '26",
       "subtitle": "March 2026",
       "list": [
@@ -1080,6 +995,93 @@
         {
           "name": "COMPUNNEL SOFTWARE GROUP INC.",
           "count": 33
+        }
+      ]
+    },
+    {
+      "tabKey": "next",
+      "tabLabel": "Apr '26",
+      "subtitle": "April 2026",
+      "list": [
+        {
+          "name": "Consolidated Catfish Producers, LLC",
+          "count": 227
+        },
+        {
+          "name": "Stoughton Trailers, LLC",
+          "count": 128
+        },
+        {
+          "name": "JCG Foods of Georgia, LLC",
+          "count": 90
+        },
+        {
+          "name": "NORMAN W. FRIES, INC.",
+          "count": 63
+        },
+        {
+          "name": "2R Staffing, LLC",
+          "count": 61
+        },
+        {
+          "name": "PRESTIGIOUS PLACEMENT, INC",
+          "count": 59
+        },
+        {
+          "name": "Dakota Provisions LLC",
+          "count": 59
+        },
+        {
+          "name": "LGS Staffing LLC (f/k/a Labor Guys, LLC)",
+          "count": 52
+        },
+        {
+          "name": "FMR LLC",
+          "count": 49
+        },
+        {
+          "name": "WAL-MART ASSOCIATES, INC.",
+          "count": 43
+        },
+        {
+          "name": "SNAP INC.",
+          "count": 43
+        },
+        {
+          "name": "Mastercard Technologies, LLC",
+          "count": 43
+        },
+        {
+          "name": "Case Farms Processing, Inc",
+          "count": 43
+        },
+        {
+          "name": "NATURE'S WAY FARMS, LLC",
+          "count": 36
+        },
+        {
+          "name": "Metromont LLC",
+          "count": 36
+        },
+        {
+          "name": "Tesla, Inc.",
+          "count": 34
+        },
+        {
+          "name": "ServiceNow, Inc.",
+          "count": 34
+        },
+        {
+          "name": "PECO FOODS, INC",
+          "count": 34
+        },
+        {
+          "name": "Randstad Digital, LLC",
+          "count": 32
+        },
+        {
+          "name": "Lucid USA, Inc.",
+          "count": 32
         }
       ]
     }
