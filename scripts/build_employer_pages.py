@@ -607,46 +607,6 @@ CSS = """
 HEAD_TOP = """<!DOCTYPE html>
 <html lang="en">
 <head>
-<script type="text/javascript" src="//monu.delivery/site/6/7/24ec8e-ce2f-4a85-ba1a-e1a4ecaea496.js" data-cfasync="false"></script>
-<!-- ImmiLane: collapse EMPTY Monumetric ad slots until a real ad fills them (added 2026-06-24). Removes blank reserved gaps while ads are unfilled; reveals each slot at its reserved size the moment a creative loads. Does not touch the loader or ad-unit ids. -->
-<style id="mmt-empty-collapse-css">div[id^="mmt-"]:not([data-mmt-filled]){min-height:0}</style>
-<script id="mmt-empty-collapse">
-(function(){
-  var SEL='div[id^="mmt-"][id$="_zone"], div[id^="mmt-"][id$="_placeholder"]';
-  function realAd(z){
-    var f=z.getElementsByTagName('iframe');
-    for(var i=0;i<f.length;i++){var r=f[i].getBoundingClientRect();if(r.height>1&&r.width>1)return true;}
-    return false;
-  }
-  function sweep(){
-    var z=document.querySelectorAll(SEL);
-    for(var i=0;i<z.length;i++){
-      var el=z[i];
-      if(el.getAttribute('data-mmt-filled')==='1')continue;
-      if(realAd(el)){
-        el.setAttribute('data-mmt-filled','1');
-        var o=el.getAttribute('data-mmt-orig-mh');
-        if(o)el.style.setProperty('min-height',o,'important');
-        else el.style.removeProperty('min-height');
-        continue;
-      }
-      if(el.getAttribute('data-mmt-collapsed')!=='1'){
-        el.setAttribute('data-mmt-orig-mh',el.style.getPropertyValue('min-height'));
-        el.setAttribute('data-mmt-collapsed','1');
-      }
-      var cur=el.style.getPropertyValue('min-height');
-      if(cur!=='0px'&&cur!=='0')el.style.setProperty('min-height','0','important');
-    }
-  }
-  function start(){
-    sweep();
-    try{new MutationObserver(sweep).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['style','id']});}catch(e){}
-    var n=0,iv=setInterval(function(){sweep();if(++n>120)clearInterval(iv);},1000);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);
-  else start();
-})();
-</script>
 <meta charset="UTF-8">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -664,36 +624,6 @@ HEAD_BOTTOM = """<script async src="https://www.googletagmanager.com/gtag/js?id=
 """
 
 BODY_TOP = """<body>
-<!-- Monumetric anchored ad units (self-positioning via loader) — BEGIN -->
-<!-- Pillar side rails are gated: the slot divs are only created (and only then
-     registered with Monumetric) when the viewport is at least PILLAR_MIN_WIDTH px
-     wide. Below that the divs never exist, so no ad is requested — laptops get a
-     clean full-width dashboard, wide monitors serve pillars exactly as before. -->
-<script type="text/javascript" data-cfasync="false">
-(function () {
-  var PILLAR_MIN_WIDTH = 1840; // px — pillars need ~300px per side; only fits on wide external monitors
-  if (window.innerWidth < PILLAR_MIN_WIDTH) return;
-  var pillars = [
-    "b49d4117-779e-4093-bc4b-04a427fc102d", /* Pillar - Right */
-    "1de40a31-0af3-4522-be14-84d8900c57b0"  /* Pillar - Left */
-  ];
-  var here = document.currentScript;
-  $MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || [];
-  pillars.forEach(function (uuid) {
-    var d = document.createElement("div");
-    d.id = "mmt-" + uuid;
-    here.parentNode.insertBefore(d, here);
-    $MMT.cmd.push(function () { $MMT.display.slots.push([uuid]); });
-  });
-})();
-</script>
-<div id="mmt-2ebba6a6-83c2-44c0-9ad4-9c1ded6e4511"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["2ebba6a6-83c2-44c0-9ad4-9c1ded6e4511"]); })</script>
-<div id="mmt-d33dabc7-369a-4126-8a86-ff0f346c42ea"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["d33dabc7-369a-4126-8a86-ff0f346c42ea"]); })</script>
-<div id="mmt-4b3cdef0-e13a-48ab-bff9-b996ba62c869"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["4b3cdef0-e13a-48ab-bff9-b996ba62c869"]); })</script>
-<!-- Monumetric anchored ad units — END -->
 <nav>
   <div class="logo"><a href="/"><div class="logo-icon">&#127963;&#65039;</div>PERM Tracker</a></div>
   <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">&#9776;</button>
@@ -710,13 +640,6 @@ BODY_TOP = """<body>
     <div class="nav-utils"><button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode"><span class="theme-toggle-icon moon">&#127769;</span><span class="theme-toggle-icon sun">&#9728;&#65039;</span></button></div>
   </div>
 </nav>
-"""
-
-IN_CONTENT_AD = """
-    <!-- Monumetric In-Content Repeatable ad unit — BEGIN -->
-    <div id="mmt-a0e6cd6c-321d-4e87-97a2-f2eb855508e5"></div>
-    <script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["a0e6cd6c-321d-4e87-97a2-f2eb855508e5"]); })</script>
-    <!-- Monumetric In-Content Repeatable ad unit — END -->
 """
 
 FOOTER = """<footer>
@@ -736,7 +659,7 @@ document.getElementById('nav-toggle').addEventListener('click', function() {
 
 
 def shared_widgets(root: str) -> str:
-    """Feedback widget + session-check, copied verbatim from the guide template
+    """Feedback widget + page-view count include, copied verbatim from the guide template
     so every page shares the same behaviour."""
     src = open(os.path.join(root, "guide-how-dol-processes-perm.html"), encoding="utf-8").read()
     m = re.search(r"(<!-- Feedback Widget \(shared across all pages\) -->.*?<!-- /il-session-check -->)", src, re.S)
@@ -745,26 +668,17 @@ def shared_widgets(root: str) -> str:
     return m.group(1)
 
 
-SHIELD_RE = re.compile(r"<!-- il-shield -->.*?<!-- /il-shield -->", re.S)
-MONU_TAG_RE = re.compile(r'<script[^>]*src="//monu\.delivery/site/[^"]+"[^>]*></script>')
+SHIELD_RE = re.compile(r"\n?<!-- il-shield -->.*?<!-- /il-shield -->", re.S)
 
 
 def shared_shield(root: str) -> str:
-    """The no-peek head block (written by scripts/insert_session_check.py), copied
-    verbatim from the guide template like shared_widgets(); "" if it has none."""
-    src = open(os.path.join(root, "guide-how-dol-processes-perm.html"), encoding="utf-8").read()
-    m = SHIELD_RE.search(src)
-    return m.group(0) if m else ""
+    """No head block since the ads came off (Dec 4, 2026); kept so callers need no change."""
+    return ""
 
 
-def with_shield(html: str, shield: str) -> str:
-    """Put the head block right after the Monumetric tag (or refresh it)."""
-    if not shield:
-        return SHIELD_RE.sub("", html)
-    if SHIELD_RE.search(html):
-        return SHIELD_RE.sub(lambda _: shield, html, count=1)
-    m = MONU_TAG_RE.search(html)
-    return html[:m.end()] + "\n" + shield + html[m.end():] if m else html
+def with_shield(html: str, shield: str = "") -> str:
+    """Remove a leftover ad-block head block, if any (pages carry none since Dec 4, 2026)."""
+    return SHIELD_RE.sub("", html)
 
 
 # ── employer page ────────────────────────────────────────────────────────────
@@ -1065,7 +979,6 @@ def build_page(m: dict, ctx: dict) -> str:
     {stats_html}
     {alias_html}
     <p>Open the <a href="/employer?e={esc(slug)}">interactive profile for {esc(name)}</a> for charts, or browse the <a href="/leaderboard">full employer leaderboard</a>.</p>
-{IN_CONTENT_AD}
     <h2 id="perm-by-year">PERM cases by fiscal year</h2>
     <p>Green-card labor certification cases for {esc(name)} as published in DOL's PERM disclosure files. Each fiscal year counts the cases DOL <em>decided</em> that year (certified, denied or withdrawn); the certification rate excludes withdrawn cases. The median offered wage is the annualized wage on certified applications.</p>
     {perm_table}
@@ -1168,7 +1081,6 @@ def build_hub(members: List[dict], ctx: dict) -> str:
 
   <div class="content">
     <p>Ranked by total PERM cases in DOL's PERM disclosure files (certified, denied and withdrawn, FY2008–FY2026 year-to-date). "Pending now" is from ImmiLane's live case-status tracker (filings since November 2024); the H-1B salary is the median offered wage on {esc((top[0].get('h1b') or {}).get('fy') or 'FY2025') if top else 'FY2025'} LCA filings. Looking for a smaller employer? <a href="/leaderboard">Search all {n(total_emp)} employers</a>.</p>
-{IN_CONTENT_AD}
     <h2 id="top">Top {len(top)} by PERM filing volume</h2>
     {table}
 
