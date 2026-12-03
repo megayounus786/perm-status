@@ -76,6 +76,14 @@
   .panel.err { display: block; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.3); }
   .panel.info { display: block; background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.3); color: var(--text-secondary); }
   .panel a { color: #60a5fa; }
+  .request-link { margin: 8px 0 24px; padding: 18px 20px; border-radius: 12px; background: var(--card-bg); border: 1px solid var(--card-border); }
+  .request-link h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+  .request-link p { font-size: 13.5px; line-height: 1.6; color: var(--text-secondary); margin-bottom: 12px; }
+  .request-form { display: flex; gap: 10px; flex-wrap: wrap; }
+  .request-form input { flex: 1 1 220px; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 10px; color: var(--text-primary); font-family: inherit; font-size: 13.5px; padding: 10px 12px; outline: none; }
+  .request-form input:focus { border-color: rgba(59,130,246,0.6); }
+  .request-result { margin-top: 10px; font-size: 13px; line-height: 1.6; color: var(--text-secondary); }
+  .request-result.err { color: #f87171; }
   footer { text-align: center; padding: 32px 24px; color: var(--text-dim); font-size: 12px; border-top: 1px solid var(--sep); margin-top: 48px; position: relative; z-index: 1; }
   footer a { color: var(--text-muted); text-decoration: none; }
 </style>
@@ -94,6 +102,15 @@
   </div>
 
   <div class="panel" id="panel"></div>
+  <section class="request-link" id="request" hidden>
+    <h3>Get a new sign-in link</h3>
+    <p>Enter the email you subscribed with and we&rsquo;ll send you a secure sign-in link (valid 30 minutes).</p>
+    <div class="request-form">
+      <input type="email" id="request-email" placeholder="you@example.com" autocomplete="email" aria-label="Email address">
+      <button type="button" class="btn btn-primary" id="request-submit">Email me a sign-in link</button>
+    </div>
+    <div class="request-result" id="request-result" role="status"></div>
+  </section>
   <div id="subs"></div>
 </div>
 
@@ -153,8 +170,40 @@ function billingLine(s) {
 
 function fail(msg) {
   panel.className = 'panel err';
-  panel.innerHTML = msg + '<br><a href="subscribe#manage">Request a new sign-in link</a>';
+  panel.innerHTML = msg;
+  document.getElementById('request').hidden = false;
 }
+
+// Sign-in link request (moved here from subscribe.html, which no longer has
+// a form since Case Watch closed to new sign-ups on Dec 3 2026).
+document.getElementById('request-submit').addEventListener('click', async function () {
+  const btn = this;
+  const out = document.getElementById('request-result');
+  const email = document.getElementById('request-email').value.trim();
+  out.className = 'request-result';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    out.className = 'request-result err';
+    out.textContent = 'Please enter a valid email address.';
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+  try {
+    const r = await fetch(API_BASE + '/subs/manage/request', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({email})
+    });
+    const data = await r.json();
+    if (!r.ok || !data.ok) throw new Error((data.errors || ['request failed']).join(', '));
+    out.textContent = data.message || 'Done.';
+  } catch (e) {
+    out.className = 'request-result err';
+    out.textContent = 'Something went wrong: ' + e.message + ' — please try again.';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Email me a sign-in link';
+  }
+});
 
 function esc(s) {
   const d = document.createElement('div'); d.textContent = s == null ? '' : String(s);
@@ -229,7 +278,8 @@ function renderSub(s) {
     unsub.className = 'btn btn-danger'; unsub.textContent = 'Unsubscribe';
     const msg = document.createElement('div');
     msg.className = 'row-msg';
-    controls.append(sel, save, unsub);
+    // Plan changes closed with new sign-ups (Dec 3 2026): Unsubscribe only.
+    controls.append(unsub);
     card.append(controls, msg);
 
     save.addEventListener('click', async () => {
@@ -262,8 +312,8 @@ function renderSub(s) {
               + paidThrough + ', so your ' + (SERVICE[s.cadence] || 'emails')
               + ' keep coming until then. To stop all emails now, use the '
               + 'unsubscribe link in any email.'
-            : 'Emails stop immediately, any paid plan simply won’t renew '
-              + '(no further charges), and you can re-subscribe anytime.'))) return;
+            : 'Emails stop immediately and any paid plan simply won’t renew '
+              + '(no further charges).'))) return;
       unsub.disabled = true;
       try {
         const r = await fetch(API_BASE + '/subs/manage/unsubscribe', {
@@ -279,13 +329,6 @@ function renderSub(s) {
         unsub.disabled = false;
       }
     });
-  } else if (s.active_until) {
-    const hint = document.createElement('div');
-    hint.className = 'sub-meta';
-    hint.style.marginTop = '12px';
-    hint.innerHTML = 'Changed your mind? <a href="subscribe" style="color:#60a5fa">Submit the subscribe form</a> ' +
-      'again with this email and case number — you can resume without paying twice.';
-    card.appendChild(hint);
   }
   return card;
 }
@@ -303,8 +346,7 @@ async function load() {
     subsEl.innerHTML = '';
     if (!data.subscriptions.length) {
       panel.className = 'panel info';
-      panel.innerHTML = 'No Case Watch subscriptions for this address yet. ' +
-        '<a href="subscribe">Start watching a case →</a>';
+      panel.innerHTML = 'No Case Watch subscriptions for this address.';
       return;
     }
     panel.className = 'panel';

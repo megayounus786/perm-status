@@ -410,7 +410,6 @@ setTimeout(function(){if(!S.owned)S.done()},2500);
       <li><a href="leaderboard">Top Employers</a></li>
       <li><a href="visa-bulletin">Visa Bulletin</a></li>
       <li><a href="guides">Guides</a></li>
-      <li><a href="subscribe">Case Watch</a></li>
       <li><a href="about-perm">About PERM</a></li>
       <li><a href="faq">FAQ</a></li>
     </ul>
@@ -652,21 +651,10 @@ const API_VERSION = '3';
     });
   }
 
-  // Case Watch cross-sell shown under every non-terminal estimate result.
-  // Links into subscribe.html, pre-filling the case number when we have one.
+  // Case Watch closed to new sign-ups (Dec 3 2026): no cross-sell under
+  // estimate results any more. Kept as a no-op so the callers stay unchanged.
   function watchCtaHtml(caseNumber, imminent) {
-    var href = 'subscribe?src=estimate' +
-      (caseNumber ? '&case=' + encodeURIComponent(caseNumber) : '');
-    var pitch = imminent
-      ? '<strong>Your decision could land any day.</strong> Want an email when DOL moves your case?'
-      : '<strong>Estimates change as DOL moves.</strong> Want ImmiLane to watch ' +
-        (caseNumber ? 'this case' : 'your case') +
-        ' and email you when DOL updates it?';
-    return '<div class="est-watch-cta"><div class="est-watch-cta-text">' + pitch +
-      ' Daily or weekly digests with your updated estimate, plus status-change alerts within hours of a change.</div>' +
-      '<a class="est-watch-cta-btn" href="' + href + '" ' +
-      'onclick="if(typeof gtag===\'function\')gtag(\'event\',\'case_watch_cta_click\',{cta_source:\'estimate\'})">' +
-      'Watch this case &rarr;</a></div>';
+    return '';
   }
 
   function renderEstResult(data, isLookup) {

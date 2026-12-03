@@ -704,7 +704,6 @@ BODY_TOP = """<body>
       <li><a href="/leaderboard" class="active">Top Employers</a></li>
       <li><a href="/visa-bulletin">Visa Bulletin</a></li>
       <li><a href="/guides">Guides</a></li>
-      <li><a href="/subscribe">Case Watch</a></li>
       <li><a href="/about-perm">About PERM</a></li>
       <li><a href="/faq">FAQ</a></li>
     </ul>
@@ -912,8 +911,7 @@ def build_page(m: dict, ctx: dict) -> str:
                          '<div class="dt-wrap"><table class="dt" id="proc-table"><thead><tr><th>Decision FY</th><th class="num">Certified cases</th>'
                          '<th class="num">Median days</th><th class="num">25th pct.</th><th class="num">75th pct.</th></tr></thead>'
                          f'<tbody>{"".join(rws)}</tbody></table></div>')
-    proc_html += proc_rows + (f"<p>Estimate your own case with the <a href=\"/estimate\">PERM estimate tool</a>, or get an email when it "
-                             f"changes status with <a href=\"/subscribe\">Case Watch</a>.</p>")
+    proc_html += proc_rows + "<p>Estimate your own case with the <a href=\"/estimate\">PERM estimate tool</a>.</p>"
 
     # ── job titles ─────────────────────────────────────────────────────
     if titles:
@@ -1094,7 +1092,7 @@ def build_page(m: dict, ctx: dict) -> str:
     {('<h2 id="related-heading">Employers with similar PERM volume</h2>' + related_html) if related_html else ''}
     <p><a href="/employers">All top PERM sponsors</a> &middot; <a href="/leaderboard">Search {n(total_emp)} employers</a> &middot; <a href="/perm-status-check">Check a PERM case status</a> &middot; <a href="/guide-how-dol-processes-perm">How DOL processes PERM</a> &middot; <a href="/guide-eb1-eb2-eb3-explained">EB-1, EB-2 and EB-3 explained</a></p>
 
-    <div class="cta-box"><p>Waiting on a PERM case from {esc(name)}? Track the DOL queue on the <a href="/">live dashboard</a>, estimate your decision window with the <a href="/estimate">estimate tool</a>, or get email alerts with <a href="/subscribe">Case Watch</a>.</p></div>
+    <div class="cta-box"><p>Waiting on a PERM case from {esc(name)}? Track the DOL queue on the <a href="/">live dashboard</a>, or estimate your decision window with the <a href="/estimate">estimate tool</a>.</p></div>
     <p class="sources" id="sources">{sources}</p>
     <p class="disclaimer">Informational only &mdash; not legal advice. ImmiLane is an independent data project and is not affiliated with or endorsed by {esc(name)}, the U.S. Department of Labor, USCIS, or the Department of State. Employer names appear as filed with DOL; figures are compiled from public disclosure data and may differ from an employer's own records.</p>
   </div>
@@ -1178,7 +1176,7 @@ def build_hub(members: List[dict], ctx: dict) -> str:
     {az_nav}
     {az_groups}
 
-    <div class="cta-box"><p>Your employer's case is in the same DOL queue as everyone else's: see where DOL is today on the <a href="/">live dashboard</a>, read <a href="/guide-how-dol-processes-perm">how DOL processes PERM</a>, or get alerts with <a href="/subscribe">Case Watch</a>.</p></div>
+    <div class="cta-box"><p>Your employer's case is in the same DOL queue as everyone else's: see where DOL is today on the <a href="/">live dashboard</a>, or read <a href="/guide-how-dol-processes-perm">how DOL processes PERM</a>.</p></div>
     <p class="sources">Sources: U.S. Department of Labor OFLC PERM (ETA-9089) and LCA (ETA-9035) disclosure files; ImmiLane live PERM case-status tracker. Page updated {esc(ctx['generated'])}.</p>
     <p class="disclaimer">Informational only &mdash; not legal advice. ImmiLane is an independent data project and is not affiliated with or endorsed by any employer listed here, the U.S. Department of Labor, USCIS, or the Department of State.</p>
   </div>
