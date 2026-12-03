@@ -271,7 +271,7 @@
           '<h3>How to turn it off</h3>' + how +
           '<button type="button" class="il-gate-btn">I’ve turned it off — reload</button>' +
           '<p class="il-gate-foot">Still seeing this after turning it off? <a href="/support">Contact support</a>.</p>' +
-          '<p class="il-gate-foot"><a href="/manage">Manage or cancel Case Watch</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>' +
+          '<p class="il-gate-foot"><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>' +
         '</div>';
 
       // Everything behind the notice becomes inert: no clicks, no focus, hidden from screen readers.

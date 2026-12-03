@@ -5,7 +5,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
-<title>Manage Subscriptions — Case Watch | ImmiLane</title>
+<title>Manage Former Case Watch Subscriptions | ImmiLane</title>
 <meta name="robots" content="noindex"><!-- keep: token-gated private page -->
 <script>if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -98,6 +98,7 @@
   <div class="hero">
     <h1>ImmiLane Case Watch</h1>
     <h2>Manage your subscriptions</h2>
+    <p>Case Watch was discontinued on December 3, 2026. Former subscribers can sign in here to see their subscription and unsubscribe from any remaining emails. For a question about a past charge, email <a href="mailto:support@immilane.com">support@immilane.com</a>.</p>
     <p id="who"></p>
   </div>
 
@@ -127,20 +128,15 @@ document.getElementById('theme-toggle').addEventListener('click', function() {
 const API_BASE = 'https://api.immilane.com';
 const TOKEN = new URLSearchParams(location.search).get('token') || '';
 const PLAN_LABELS = {
-  daily: 'Daily Digest — $8.99/mo',
-  weekly: 'Weekly Digest — $4.99/mo',
-  alerts: 'Change Alerts Only — $2.99/mo'
+  daily: 'Daily Digest',
+  weekly: 'Weekly Digest',
+  alerts: 'Change Alerts Only'
 };
 const panel = document.getElementById('panel');
 const subsEl = document.getElementById('subs');
 let BILLING_ENABLED = false;
 
 // billing_status → footer line under each case (staging: 'beta' = free)
-function planPrice(cadence) {
-  const lab = PLAN_LABELS[cadence] || '';
-  return lab.includes('— ') ? lab.split('— ')[1] : '';
-}
-
 // What each plan keeps sending through a paid period after a cancel.
 const SERVICE = {
   daily: 'daily emails and status alerts',
@@ -158,9 +154,9 @@ function billingLine(s) {
   if (bs === 'beta') return 'Free beta subscription';
   if (bs === 'active') {
     const renews = fmtDate(s.current_period_end);
-    const price = planPrice(s.cadence);
-    if (renews) return 'Renews ' + renews + (price ? ' · ' + price : '');
-    return 'Paid via Stripe' + (price ? ' · ' + price : '');
+    const plan = PLAN_LABELS[s.cadence] || '';
+    if (renews) return 'Renews ' + renews + (plan ? ' · ' + plan : '');
+    return 'Paid via Stripe' + (plan ? ' · ' + plan : '');
   }
   if (bs === 'checkout_pending') return '⚠ Payment not completed — emails start after checkout';
   if (bs === 'past_due') return '⚠ Payment issue — we’ll keep emailing during a short grace period';
@@ -266,40 +262,13 @@ function renderSub(s) {
   if (s.active) {
     const controls = document.createElement('div');
     controls.className = 'sub-controls';
-    const sel = document.createElement('select');
-    for (const [val, lab] of Object.entries(PLAN_LABELS)) {
-      const o = document.createElement('option');
-      o.value = val; o.textContent = lab; o.selected = val === s.cadence;
-      sel.appendChild(o);
-    }
-    const save = document.createElement('button');
-    save.className = 'btn btn-primary'; save.textContent = 'Save plan';
     const unsub = document.createElement('button');
     unsub.className = 'btn btn-danger'; unsub.textContent = 'Unsubscribe';
     const msg = document.createElement('div');
     msg.className = 'row-msg';
-    // Plan changes closed with new sign-ups (Dec 3 2026): Unsubscribe only.
+    // Case Watch discontinued (Dec 3 2026): Unsubscribe only, no plan change.
     controls.append(unsub);
     card.append(controls, msg);
-
-    save.addEventListener('click', async () => {
-      save.disabled = true;
-      try {
-        const r = await fetch(API_BASE + '/subs/manage/update', {
-          method: 'POST', headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify({token: TOKEN, sub_id: s.id, cadence: sel.value})
-        });
-        const data = await r.json();
-        if (!r.ok || !data.ok) throw new Error((data.errors || ['update failed']).join(', '));
-        msg.className = 'row-msg ok';
-        msg.textContent = 'Plan updated to ' + PLAN_LABELS[sel.value] + '.' +
-          (BILLING_ENABLED && (s.billing_status === 'active' || s.billing_status === 'past_due')
-            ? ' The new rate applies from your next renewal — no mid-cycle charges.' : '');
-      } catch (e) {
-        msg.className = 'row-msg err';
-        msg.textContent = 'Could not update: ' + e.message;
-      } finally { save.disabled = false; }
-    });
 
     unsub.addEventListener('click', async () => {
       // Paid plan (cancel_at_period_end): its digests and alerts keep
