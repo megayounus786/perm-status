@@ -2,70 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script type="text/javascript" src="//monu.delivery/site/6/7/24ec8e-ce2f-4a85-ba1a-e1a4ecaea496.js" data-cfasync="false"></script>
-<!-- il-shield -->
-<style id="il-shield-css">html.il-shield body{opacity:0!important;visibility:hidden!important}</style>
-<script id="il-shield">
-/* Ad-block notice, part 1 of 2 (part 2: assets/il-session.js). Written by scripts/insert_session_check.py -- edit there. Hides the page until the ad-block check has answered, only when the Monumetric script above did not run; never for crawlers, the open pages, or a switch that is not "on". */
-(function(){try{
-var M="on",A=false,L='https://monu.delivery/site/6/7/24ec8e-ce2f-4a85-ba1a-e1a4ecaea496.js',O=['subscribe', 'manage', 'refund', 'terms', 'privacy', 'disclaimer', 'support'],B=/bot|crawl|spider|slurp|google-|googleother|mediapartners|lighthouse|pagespeed|headless|bingpreview|facebookexternalhit|preview|embedly|ia_archiver|gtmetrix|pingdom|uptime|phantom|puppeteer|playwright|selenium/i;
-if(M!=='on'||window.__ilShield)return;
-if(!A&&window.$MMT&&window.$MMT.dsloaded)return;
-var n=navigator;if(B.test(n.userAgent||'')||n.webdriver===true)return;
-if(O.indexOf((location.pathname||'/').toLowerCase().replace(/\.html$/,'').split('/')[1]||'')!==-1)return;
-if(!window.fetch||!window.Promise||!window.performance||!performance.now)return;
-var de=document.documentElement,S={t0:performance.now(),e:{}},e=S.e;
-try{S.flag=+localStorage.getItem('il-wall')>Date.now()}catch(x){}
-try{S.retry=sessionStorage.getItem('il-retry')==='1';sessionStorage.removeItem('il-retry')}catch(x){}
-S.done=function(){de.classList.remove('il-shield');de.removeAttribute('aria-busy')};
-window.__ilShield=S;de.classList.add('il-shield');de.setAttribute('aria-busy','true');
-var d=document.createElement('script');d.async=true;d.onload=function(){e.s=0};d.onerror=function(){e.s=1};d.src='/ad_header.js';(document.head||de).appendChild(d);
-fetch(L,{mode:'no-cors'}).then(function(){e.f=0},function(){e.f=1});
-fetch('/assets/il-config.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){e.m=j&&typeof j.wall==='string'?j.wall:'off'},function(){e.m='off'});
-document.addEventListener('DOMContentLoaded',function(){if(!S.owned)S.done()});
-setTimeout(function(){if(!S.owned)S.done()},2500);
-}catch(x){try{document.documentElement.classList.remove('il-shield')}catch(y){}}})();
-</script>
-<!-- /il-shield -->
-<!-- ImmiLane: collapse EMPTY Monumetric ad slots until a real ad fills them (added 2026-06-24). Removes blank reserved gaps while ads are unfilled; reveals each slot at its reserved size the moment a creative loads. Does not touch the loader or ad-unit ids. -->
-<style id="mmt-empty-collapse-css">div[id^="mmt-"]:not([data-mmt-filled]){min-height:0}</style>
-<script id="mmt-empty-collapse">
-(function(){
-  var SEL='div[id^="mmt-"][id$="_zone"], div[id^="mmt-"][id$="_placeholder"]';
-  function realAd(z){
-    var f=z.getElementsByTagName('iframe');
-    for(var i=0;i<f.length;i++){var r=f[i].getBoundingClientRect();if(r.height>1&&r.width>1)return true;}
-    return false;
-  }
-  function sweep(){
-    var z=document.querySelectorAll(SEL);
-    for(var i=0;i<z.length;i++){
-      var el=z[i];
-      if(el.getAttribute('data-mmt-filled')==='1')continue;
-      if(realAd(el)){
-        el.setAttribute('data-mmt-filled','1');
-        var o=el.getAttribute('data-mmt-orig-mh');
-        if(o)el.style.setProperty('min-height',o,'important');
-        else el.style.removeProperty('min-height');
-        continue;
-      }
-      if(el.getAttribute('data-mmt-collapsed')!=='1'){
-        el.setAttribute('data-mmt-orig-mh',el.style.getPropertyValue('min-height'));
-        el.setAttribute('data-mmt-collapsed','1');
-      }
-      var cur=el.style.getPropertyValue('min-height');
-      if(cur!=='0px'&&cur!=='0')el.style.setProperty('min-height','0','important');
-    }
-  }
-  function start(){
-    sweep();
-    try{new MutationObserver(sweep).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['style','id']});}catch(e){}
-    var n=0,iv=setInterval(function(){sweep();if(++n>120)clearInterval(iv);},1000);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);
-  else start();
-})();
-</script>
 <meta charset="UTF-8">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -210,36 +146,6 @@ setTimeout(function(){if(!S.owned)S.done()},2500);
 </style>
 </head>
 <body>
-<!-- Monumetric anchored ad units (self-positioning via loader) — BEGIN -->
-<!-- Pillar side rails are gated: the slot divs are only created (and only then
-     registered with Monumetric) when the viewport is at least PILLAR_MIN_WIDTH px
-     wide. Below that the divs never exist, so no ad is requested — laptops get a
-     clean full-width dashboard, wide monitors serve pillars exactly as before. -->
-<script type="text/javascript" data-cfasync="false">
-(function () {
-  var PILLAR_MIN_WIDTH = 1840; // px — pillars need ~300px per side; only fits on wide external monitors
-  if (window.innerWidth < PILLAR_MIN_WIDTH) return;
-  var pillars = [
-    "b49d4117-779e-4093-bc4b-04a427fc102d", /* Pillar - Right */
-    "1de40a31-0af3-4522-be14-84d8900c57b0"  /* Pillar - Left */
-  ];
-  var here = document.currentScript;
-  $MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || [];
-  pillars.forEach(function (uuid) {
-    var d = document.createElement("div");
-    d.id = "mmt-" + uuid;
-    here.parentNode.insertBefore(d, here);
-    $MMT.cmd.push(function () { $MMT.display.slots.push([uuid]); });
-  });
-})();
-</script>
-<div id="mmt-2ebba6a6-83c2-44c0-9ad4-9c1ded6e4511"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["2ebba6a6-83c2-44c0-9ad4-9c1ded6e4511"]); })</script>
-<div id="mmt-d33dabc7-369a-4126-8a86-ff0f346c42ea"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["d33dabc7-369a-4126-8a86-ff0f346c42ea"]); })</script>
-<div id="mmt-4b3cdef0-e13a-48ab-bff9-b996ba62c869"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["4b3cdef0-e13a-48ab-bff9-b996ba62c869"]); })</script>
-<!-- Monumetric anchored ad units — END -->
 <nav>
   <div class="logo"><a href="/"><div class="logo-icon">&#127963;&#65039;</div>PERM Tracker</a></div>
   <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">&#9776;</button>
@@ -269,12 +175,6 @@ setTimeout(function(){if(!S.owned)S.done()},2500);
     <div class="stat-grid" id="key-stats"><div class="stat"><div class="l">PERM filings</div><div class="v ">2,360</div><div class="s">FY 2008 – FY 2026</div></div><div class="stat"><div class="l">Certification rate</div><div class="v good">97.9%</div><div class="s">2,293 certified of 2,342 adjudicated</div></div><div class="stat"><div class="l">Pending with DOL</div><div class="v live">83</div><div class="s">live tracker · 188 filings since January 2025</div></div><div class="stat"><div class="l">Median H-1B salary</div><div class="v ">$120,000</div><div class="s">408 certified LCAs · FY2025</div></div></div>
     <p>Also filed as: <span>MPHASIS LIMITED</span>.</p>
     <p>Open the <a href="/employer?e=mphasis-corporation">interactive profile for Mphasis Corporation</a> for charts, or browse the <a href="/leaderboard">full employer leaderboard</a>.</p>
-
-    <!-- Monumetric In-Content Repeatable ad unit — BEGIN -->
-    <div id="mmt-a0e6cd6c-321d-4e87-97a2-f2eb855508e5"></div>
-    <script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["a0e6cd6c-321d-4e87-97a2-f2eb855508e5"]); })</script>
-    <!-- Monumetric In-Content Repeatable ad unit — END -->
-
     <h2 id="perm-by-year">PERM cases by fiscal year</h2>
     <p>Green-card labor certification cases for Mphasis Corporation as published in DOL's PERM disclosure files. Each fiscal year counts the cases DOL <em>decided</em> that year (certified, denied or withdrawn); the certification rate excludes withdrawn cases. The median offered wage is the annualized wage on certified applications.</p>
     <div class="dt-wrap"><table class="dt" id="perm-by-year-table"><thead><tr><th>Fiscal year</th><th class="num">Cases</th><th class="num">Certified</th><th class="num">Denied</th><th class="num">Withdrawn</th><th class="num">Cert. rate</th><th class="num">Median offered wage</th></tr></thead><tbody><tr><td>FY 2008</td><td class="num">94</td><td class="num">87</td><td class="num">0</td><td class="num">7</td><td class="num">100.0%</td><td class="num">$61,600</td></tr><tr><td>FY 2009</td><td class="num">21</td><td class="num">20</td><td class="num">0</td><td class="num">1</td><td class="num">100.0%</td><td class="num">$63,815</td></tr><tr><td>FY 2010</td><td class="num">40</td><td class="num">40</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$63,815</td></tr><tr><td>FY 2011</td><td class="num">65</td><td class="num">62</td><td class="num">2</td><td class="num">1</td><td class="num">96.9%</td><td class="num">$84,900</td></tr><tr><td>FY 2012</td><td class="num">29</td><td class="num">18</td><td class="num">9</td><td class="num">2</td><td class="num">66.7%</td><td class="num">$84,900</td></tr><tr><td>FY 2013</td><td class="num">49</td><td class="num">29</td><td class="num">19</td><td class="num">1</td><td class="num">60.4%</td><td class="num">$85,600</td></tr><tr><td>FY 2014</td><td class="num">146</td><td class="num">139</td><td class="num">4</td><td class="num">3</td><td class="num">97.2%</td><td class="num">$87,720</td></tr><tr><td>FY 2015</td><td class="num">104</td><td class="num">102</td><td class="num">2</td><td class="num">0</td><td class="num">98.1%</td><td class="num">$91,110</td></tr><tr><td>FY 2016</td><td class="num">143</td><td class="num">141</td><td class="num">2</td><td class="num">0</td><td class="num">98.6%</td><td class="num">$100,760</td></tr><tr><td>FY 2017</td><td class="num">233</td><td class="num">227</td><td class="num">3</td><td class="num">3</td><td class="num">98.7%</td><td class="num">$100,760</td></tr><tr><td>FY 2018</td><td class="num">169</td><td class="num">165</td><td class="num">4</td><td class="num">0</td><td class="num">97.6%</td><td class="num">$107,270</td></tr><tr><td>FY 2019</td><td class="num">262</td><td class="num">259</td><td class="num">3</td><td class="num">0</td><td class="num">98.9%</td><td class="num">$96,370</td></tr><tr><td>FY 2020</td><td class="num">139</td><td class="num">139</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$96,600</td></tr><tr><td>FY 2021</td><td class="num">203</td><td class="num">203</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$96,600</td></tr><tr><td>FY 2022</td><td class="num">147</td><td class="num">147</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$100,600</td></tr><tr><td>FY 2023</td><td class="num">134</td><td class="num">134</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$114,500</td></tr><tr><td>FY 2024</td><td class="num">167</td><td class="num">166</td><td class="num">1</td><td class="num">0</td><td class="num">99.4%</td><td class="num">$109,300</td></tr><tr><td>FY 2025</td><td class="num">132</td><td class="num">132</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$116,000</td></tr><tr class="partial"><td>FY 2026 <small>(year-to-date)</small></td><td class="num">83</td><td class="num">83</td><td class="num">0</td><td class="num">0</td><td class="num">100.0%</td><td class="num">$126,900</td></tr><tr><th>All years</th><th class="num">2,360</th><th class="num">2,293</th><th class="num">49</th><th class="num">18</th><th class="num">97.9%</th><th class="num">—</th></tr></tbody></table></div>
@@ -471,7 +371,7 @@ document.getElementById('nav-toggle').addEventListener('click', function() {
 </script>
 
 <!-- il-session-check -->
-<script src="/assets/il-session.js?v=144960ff" defer></script>
+<script src="/assets/il-session.js?v=3a7670ca" defer></script>
 <!-- /il-session-check -->
 </body>
 </html>

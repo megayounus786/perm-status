@@ -1,70 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script type="text/javascript" src="//monu.delivery/site/6/7/24ec8e-ce2f-4a85-ba1a-e1a4ecaea496.js" data-cfasync="false"></script>
-<!-- il-shield -->
-<style id="il-shield-css">html.il-shield body{opacity:0!important;visibility:hidden!important}</style>
-<script id="il-shield">
-/* Ad-block notice, part 1 of 2 (part 2: assets/il-session.js). Written by scripts/insert_session_check.py -- edit there. Hides the page until the ad-block check has answered, only when the Monumetric script above did not run; never for crawlers, the open pages, or a switch that is not "on". */
-(function(){try{
-var M="on",A=false,L='https://monu.delivery/site/6/7/24ec8e-ce2f-4a85-ba1a-e1a4ecaea496.js',O=['subscribe', 'manage', 'refund', 'terms', 'privacy', 'disclaimer', 'support'],B=/bot|crawl|spider|slurp|google-|googleother|mediapartners|lighthouse|pagespeed|headless|bingpreview|facebookexternalhit|preview|embedly|ia_archiver|gtmetrix|pingdom|uptime|phantom|puppeteer|playwright|selenium/i;
-if(M!=='on'||window.__ilShield)return;
-if(!A&&window.$MMT&&window.$MMT.dsloaded)return;
-var n=navigator;if(B.test(n.userAgent||'')||n.webdriver===true)return;
-if(O.indexOf((location.pathname||'/').toLowerCase().replace(/\.html$/,'').split('/')[1]||'')!==-1)return;
-if(!window.fetch||!window.Promise||!window.performance||!performance.now)return;
-var de=document.documentElement,S={t0:performance.now(),e:{}},e=S.e;
-try{S.flag=+localStorage.getItem('il-wall')>Date.now()}catch(x){}
-try{S.retry=sessionStorage.getItem('il-retry')==='1';sessionStorage.removeItem('il-retry')}catch(x){}
-S.done=function(){de.classList.remove('il-shield');de.removeAttribute('aria-busy')};
-window.__ilShield=S;de.classList.add('il-shield');de.setAttribute('aria-busy','true');
-var d=document.createElement('script');d.async=true;d.onload=function(){e.s=0};d.onerror=function(){e.s=1};d.src='/ad_header.js';(document.head||de).appendChild(d);
-fetch(L,{mode:'no-cors'}).then(function(){e.f=0},function(){e.f=1});
-fetch('/assets/il-config.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){e.m=j&&typeof j.wall==='string'?j.wall:'off'},function(){e.m='off'});
-document.addEventListener('DOMContentLoaded',function(){if(!S.owned)S.done()});
-setTimeout(function(){if(!S.owned)S.done()},2500);
-}catch(x){try{document.documentElement.classList.remove('il-shield')}catch(y){}}})();
-</script>
-<!-- /il-shield -->
-<!-- ImmiLane: collapse EMPTY Monumetric ad slots until a real ad fills them (added 2026-06-24). Removes blank reserved gaps while ads are unfilled; reveals each slot at its reserved size the moment a creative loads. Does not touch the loader or ad-unit ids. -->
-<style id="mmt-empty-collapse-css">div[id^="mmt-"]:not([data-mmt-filled]){min-height:0}</style>
-<script id="mmt-empty-collapse">
-(function(){
-  var SEL='div[id^="mmt-"][id$="_zone"], div[id^="mmt-"][id$="_placeholder"]';
-  function realAd(z){
-    var f=z.getElementsByTagName('iframe');
-    for(var i=0;i<f.length;i++){var r=f[i].getBoundingClientRect();if(r.height>1&&r.width>1)return true;}
-    return false;
-  }
-  function sweep(){
-    var z=document.querySelectorAll(SEL);
-    for(var i=0;i<z.length;i++){
-      var el=z[i];
-      if(el.getAttribute('data-mmt-filled')==='1')continue;
-      if(realAd(el)){
-        el.setAttribute('data-mmt-filled','1');
-        var o=el.getAttribute('data-mmt-orig-mh');
-        if(o)el.style.setProperty('min-height',o,'important');
-        else el.style.removeProperty('min-height');
-        continue;
-      }
-      if(el.getAttribute('data-mmt-collapsed')!=='1'){
-        el.setAttribute('data-mmt-orig-mh',el.style.getPropertyValue('min-height'));
-        el.setAttribute('data-mmt-collapsed','1');
-      }
-      var cur=el.style.getPropertyValue('min-height');
-      if(cur!=='0px'&&cur!=='0')el.style.setProperty('min-height','0','important');
-    }
-  }
-  function start(){
-    sweep();
-    try{new MutationObserver(sweep).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['style','id']});}catch(e){}
-    var n=0,iv=setInterval(function(){sweep();if(++n>120)clearInterval(iv);},1000);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);
-  else start();
-})();
-</script>
 <meta charset="UTF-8">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -261,36 +197,6 @@ setTimeout(function(){if(!S.owned)S.done()},2500);
 </style>
 </head>
 <body>
-<!-- Monumetric anchored ad units (self-positioning via loader) — BEGIN -->
-<!-- Pillar side rails are gated: the slot divs are only created (and only then
-     registered with Monumetric) when the viewport is at least PILLAR_MIN_WIDTH px
-     wide. Below that the divs never exist, so no ad is requested — laptops get a
-     clean full-width dashboard, wide monitors serve pillars exactly as before. -->
-<script type="text/javascript" data-cfasync="false">
-(function () {
-  var PILLAR_MIN_WIDTH = 1840; // px — pillars need ~300px per side; only fits on wide external monitors
-  if (window.innerWidth < PILLAR_MIN_WIDTH) return;
-  var pillars = [
-    "b49d4117-779e-4093-bc4b-04a427fc102d", /* Pillar - Right */
-    "1de40a31-0af3-4522-be14-84d8900c57b0"  /* Pillar - Left */
-  ];
-  var here = document.currentScript;
-  $MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || [];
-  pillars.forEach(function (uuid) {
-    var d = document.createElement("div");
-    d.id = "mmt-" + uuid;
-    here.parentNode.insertBefore(d, here);
-    $MMT.cmd.push(function () { $MMT.display.slots.push([uuid]); });
-  });
-})();
-</script>
-<div id="mmt-2ebba6a6-83c2-44c0-9ad4-9c1ded6e4511"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["2ebba6a6-83c2-44c0-9ad4-9c1ded6e4511"]); })</script>
-<div id="mmt-d33dabc7-369a-4126-8a86-ff0f346c42ea"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["d33dabc7-369a-4126-8a86-ff0f346c42ea"]); })</script>
-<div id="mmt-4b3cdef0-e13a-48ab-bff9-b996ba62c869"></div>
-<script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["4b3cdef0-e13a-48ab-bff9-b996ba62c869"]); })</script>
-<!-- Monumetric anchored ad units — END -->
 <nav>
   <div class="logo"><a href="./"><div class="logo-icon">&#127963;&#65039;</div>PERM Tracker</a></div>
   <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">&#9776;</button>
@@ -318,12 +224,6 @@ setTimeout(function(){if(!S.owned)S.done()},2500);
 
   <div class="content">
     <p>If you have a PERM case pending, the single most useful thing to understand is the <strong>order</strong> in which the Department of Labor (DOL) works through its queue. Get the mental model right and the charts on the <a href="./">ImmiLane dashboard</a> stop being abstract statistics and start telling you where your case sits. This guide explains how the DOL actually moves through PERM applications, corrects a popular myth, and shows how ImmiLane reads the "processing frontier" from public data.</p>
-
-    <!-- Monumetric In-Content Repeatable ad unit — BEGIN -->
-    <div id="mmt-a0e6cd6c-321d-4e87-97a2-f2eb855508e5"></div>
-    <script type="text/javascript" data-cfasync="false">$MMT = window.$MMT || {}; $MMT.cmd = $MMT.cmd || []; $MMT.cmd.push(function(){ $MMT.display.slots.push(["a0e6cd6c-321d-4e87-97a2-f2eb855508e5"]); })</script>
-    <!-- Monumetric In-Content Repeatable ad unit — END -->
-
     <h3>The queue is organized by filing month</h3>
     <p>When an employer files an ETA Form 9089 through the DOL's FLAG system, the case is stamped with a filing date. For the purpose of analyst review, what matters most is the <strong>filing month</strong>. The DOL processes applications roughly in the order they were received, working month by month: older filing months are cleared before newer ones reach the front of the line.</p>
     <p>"Roughly" is doing real work in that sentence. The DOL does not finish one month completely before touching the next. At any given time, several adjacent filing months are <em>open</em> &mdash; partially adjudicated &mdash; while the oldest open month winds down and newer ones gradually pick up. The leading edge of this activity is what we call the <strong>processing frontier</strong>: the boundary between months that are mostly done and months that have barely been touched.</p>
@@ -526,7 +426,7 @@ document.getElementById('nav-toggle').addEventListener('click', function() {
 </script>
 
 <!-- il-session-check -->
-<script src="/assets/il-session.js?v=144960ff" defer></script>
+<script src="/assets/il-session.js?v=3a7670ca" defer></script>
 <!-- /il-session-check -->
 </body>
 </html>
