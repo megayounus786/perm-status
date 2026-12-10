@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10T09:15:09-05:00",
+  "updatedAt": "2026-12-10T12:15:59-05:00",
   "backlog": {
-    "total": 70889,
+    "total": 70715,
     "onHold": 2365,
     "startOfMonth": 73581,
     "thisMonth": {
       "name": "Dec 2026",
-      "processed": 6129,
+      "processed": 6303,
       "intake": 3437,
       "onHold": 0,
       "other": 0,
-      "decided": 6129
+      "decided": 6303
     },
     "lastMonth": {
       "name": "Nov 2026",
@@ -22,30 +22,30 @@
     }
   },
   "avgDays": {
-    "current": 263,
-    "deltaFromLastMonth": -31,
-    "certified": 261,
+    "current": 262,
+    "deltaFromLastMonth": -32,
+    "certified": 260,
     "rfi": 272,
-    "denied": 306,
+    "denied": 305,
     "trend90Day": -64,
     "windowDays": 30,
-    "sampleSize": 16725,
+    "sampleSize": 16697,
     "samples": {
-      "certified": 15420,
+      "certified": 15396,
       "rfi": 786,
-      "denied": 519
+      "denied": 515
     }
   },
   "today": {
-    "total": 44,
-    "certified": 38,
-    "rfi": 4,
+    "total": 218,
+    "certified": 206,
+    "rfi": 10,
     "denied": 2,
     "withdrawn": 0,
     "stillUpdating": false,
     "onHold": 0,
     "other": 0,
-    "decided": 44,
+    "decided": 218,
     "yesterday": {
       "total": 791,
       "certified": 677,
@@ -60,14 +60,14 @@
   "dol": {
     "label": "Apr '26",
     "monthFull": "April",
-    "day": 59,
+    "day": 60,
     "daysInMonth": 100,
-    "estFinish": "Dec 21",
-    "movementPerWeek": 7.9,
-    "casesRemaining": 2824,
+    "estFinish": "Dec 20",
+    "movementPerWeek": 8.1,
+    "casesRemaining": 2681,
     "casesOnHold": 9,
-    "latestLetter": "U",
-    "pctProcessed": 59
+    "latestLetter": "T",
+    "pctProcessed": 60
   },
   "timeline": [
     {
@@ -270,15 +270,17 @@
     {
       "label": "Feb '26",
       "total": 5607,
-      "certified": 4321,
-      "review": 342,
+      "certified": 4333,
+      "review": 330,
       "withdrawn": 226,
       "denied": 124,
       "rfi": 185,
       "status": "done",
-      "processedPct": 82.6,
+      "processedPct": 82.8,
       "onHold": 407,
-      "other": 2
+      "other": 2,
+      "todayProcessed": 12,
+      "todayDecisions": 12
     },
     {
       "label": "Mar '26",
@@ -296,19 +298,19 @@
     {
       "label": "Apr '26",
       "total": 7555,
-      "certified": 4202,
-      "review": 2824,
+      "certified": 4339,
+      "review": 2681,
       "withdrawn": 293,
       "denied": 41,
-      "rfi": 182,
+      "rfi": 188,
       "status": "active",
-      "processedPct": 58.6,
+      "processedPct": 60.5,
       "onHold": 9,
       "other": 4,
-      "dolDay": 59,
+      "dolDay": 60,
       "dolDays": 100,
-      "todayProcessed": 43,
-      "todayDecisions": 43
+      "todayProcessed": 186,
+      "todayDecisions": 186
     },
     {
       "label": "May '26",
@@ -737,14 +739,14 @@
     },
     {
       "date": "2026-12-10",
-      "total": 44,
-      "certified": 38,
-      "rfi": 4,
+      "total": 218,
+      "certified": 206,
+      "rfi": 10,
       "denied": 2,
       "withdrawn": 0,
       "onHold": 0,
       "other": 0,
-      "decided": 44
+      "decided": 218
     }
   ],
   "rateWeeks": [
@@ -871,14 +873,14 @@
     },
     {
       "weekStart": "2026-12-07",
-      "total": 2500,
-      "certified": 2200,
-      "rfi": 167,
+      "total": 2674,
+      "certified": 2368,
+      "rfi": 173,
       "denied": 127,
       "withdrawn": 6,
       "onHold": 0,
       "other": 0,
-      "decided": 2500,
+      "decided": 2674,
       "partial": true
     }
   ],
@@ -900,10 +902,10 @@
       "tabKey": "next",
       "tabLabel": "Apr",
       "subtitle": "April 2026 filings \u00b7 7,542 total",
-      "certified": 4202,
-      "review": 2824,
+      "certified": 4339,
+      "review": 2681,
       "withdrawn": 293,
-      "rfi": 182,
+      "rfi": 188,
       "denied": 41,
       "onHold": 9,
       "other": 4
