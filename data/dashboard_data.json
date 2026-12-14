@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:13:26-05:00",
+  "updatedAt": "2026-12-13T23:43:21-05:00",
   "backlog": {
     "total": 71559,
     "onHold": 2365,
@@ -29,9 +29,9 @@
     "denied": 306,
     "trend90Day": -66,
     "windowDays": 30,
-    "sampleSize": 15608,
+    "sampleSize": 15604,
     "samples": {
-      "certified": 14370,
+      "certified": 14366,
       "rfi": 741,
       "denied": 497
     }
@@ -62,8 +62,8 @@
     "monthFull": "May",
     "day": 6,
     "daysInMonth": 100,
-    "estFinish": "Feb 24",
-    "movementPerWeek": 2.8,
+    "estFinish": "Feb 27",
+    "movementPerWeek": 2.7,
     "casesRemaining": 7066,
     "casesOnHold": 236,
     "latestLetter": "I",
