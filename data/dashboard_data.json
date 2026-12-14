@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-13T18:13:19-05:00",
+  "updatedAt": "2026-12-13T21:13:26-05:00",
   "backlog": {
-    "total": 71560,
+    "total": 71559,
     "onHold": 2365,
     "startOfMonth": 73567,
     "thisMonth": {
       "name": "Dec 2026",
-      "processed": 7609,
+      "processed": 7610,
       "intake": 5602,
       "onHold": 0,
       "other": 0,
-      "decided": 7609
+      "decided": 7610
     },
     "lastMonth": {
       "name": "Nov 2026",
@@ -27,25 +27,25 @@
     "certified": 255,
     "rfi": 269,
     "denied": 306,
-    "trend90Day": -67,
+    "trend90Day": -66,
     "windowDays": 30,
-    "sampleSize": 15709,
+    "sampleSize": 15608,
     "samples": {
-      "certified": 14465,
-      "rfi": 747,
+      "certified": 14370,
+      "rfi": 741,
       "denied": 497
     }
   },
   "today": {
-    "total": 165,
+    "total": 166,
     "certified": 158,
-    "rfi": 7,
+    "rfi": 8,
     "denied": 0,
     "withdrawn": 0,
     "stillUpdating": false,
     "onHold": 0,
     "other": 0,
-    "decided": 165,
+    "decided": 166,
     "yesterday": {
       "total": 44,
       "certified": 44,
@@ -62,8 +62,8 @@
     "monthFull": "May",
     "day": 6,
     "daysInMonth": 100,
-    "estFinish": "Feb 21",
-    "movementPerWeek": 2.9,
+    "estFinish": "Feb 24",
+    "movementPerWeek": 2.8,
     "casesRemaining": 7066,
     "casesOnHold": 236,
     "latestLetter": "I",
@@ -295,16 +295,16 @@
       "label": "Apr '26",
       "total": 7555,
       "certified": 5188,
-      "review": 1806,
+      "review": 1805,
       "withdrawn": 294,
       "denied": 47,
-      "rfi": 207,
+      "rfi": 208,
       "status": "processing",
       "processedPct": 72.0,
       "onHold": 9,
       "other": 4,
-      "todayProcessed": 162,
-      "todayDecisions": 162
+      "todayProcessed": 163,
+      "todayDecisions": 163
     },
     {
       "label": "May '26",
@@ -737,14 +737,14 @@
     },
     {
       "date": "2026-12-13",
-      "total": 165,
+      "total": 166,
       "certified": 158,
-      "rfi": 7,
+      "rfi": 8,
       "denied": 0,
       "withdrawn": 0,
       "onHold": 0,
       "other": 0,
-      "decided": 165
+      "decided": 166
     }
   ],
   "rateWeeks": [
@@ -871,14 +871,14 @@
     },
     {
       "weekStart": "2026-12-07",
-      "total": 3980,
+      "total": 3981,
       "certified": 3605,
-      "rfi": 205,
+      "rfi": 206,
       "denied": 162,
       "withdrawn": 8,
       "onHold": 0,
       "other": 0,
-      "decided": 3980,
+      "decided": 3981,
       "partial": true
     }
   ],
@@ -889,9 +889,9 @@
       "tabLabel": "Apr",
       "subtitle": "April 2026 filings \u00b7 7,542 total",
       "certified": 5188,
-      "review": 1806,
+      "review": 1805,
       "withdrawn": 294,
-      "rfi": 207,
+      "rfi": 208,
       "denied": 47,
       "onHold": 9,
       "other": 4
