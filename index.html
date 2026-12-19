@@ -1002,18 +1002,18 @@
 <script>
 /* ===== DASHBOARD_DATA START ===== */
 window.DASHBOARD_DATA = {
-  "updatedAt": "2026-12-18T15:08:51-05:00",
+  "updatedAt": "2026-12-19T09:09:24-05:00",
   "backlog": {
-    "total": 69753,
+    "total": 69534,
     "onHold": 2365,
     "startOfMonth": 73540,
     "thisMonth": {
       "name": "Dec 2026",
-      "processed": 11434,
+      "processed": 11653,
       "intake": 7647,
       "onHold": 0,
       "other": 0,
-      "decided": 11434
+      "decided": 11653
     },
     "lastMonth": {
       "name": "Nov 2026",
@@ -1025,52 +1025,52 @@ window.DASHBOARD_DATA = {
     }
   },
   "avgDays": {
-    "current": 248,
-    "deltaFromLastMonth": -39,
+    "current": 247,
+    "deltaFromLastMonth": -40,
     "certified": 245,
     "rfi": 264,
     "denied": 302,
     "trend90Day": -69,
     "windowDays": 30,
-    "sampleSize": 16474,
+    "sampleSize": 16607,
     "samples": {
-      "certified": 15210,
-      "rfi": 747,
-      "denied": 517
+      "certified": 15345,
+      "rfi": 744,
+      "denied": 518
     }
   },
   "today": {
-    "total": 0,
-    "certified": 0,
+    "total": 40,
+    "certified": 40,
     "rfi": 0,
     "denied": 0,
     "withdrawn": 0,
     "stillUpdating": false,
     "onHold": 0,
     "other": 0,
-    "decided": 0,
+    "decided": 40,
     "yesterday": {
-      "total": 311,
-      "certified": 306,
+      "total": 490,
+      "certified": 484,
       "rfi": 2,
-      "denied": 2,
+      "denied": 3,
       "withdrawn": 1,
       "onHold": 0,
       "other": 0,
-      "decided": 311
+      "decided": 490
     }
   },
   "dol": {
     "label": "May '26",
     "monthFull": "May",
-    "day": 35,
+    "day": 37,
     "daysInMonth": 100,
-    "estFinish": "Jan 7",
-    "movementPerWeek": 7.5,
-    "casesRemaining": 4716,
+    "estFinish": "Jan 5",
+    "movementPerWeek": 7.9,
+    "casesRemaining": 4538,
     "casesOnHold": 236,
     "latestLetter": "W",
-    "pctProcessed": 35
+    "pctProcessed": 37
   },
   "timeline": [
     {
@@ -1297,30 +1297,32 @@ window.DASHBOARD_DATA = {
     {
       "label": "Apr '26",
       "total": 7555,
-      "certified": 6403,
-      "review": 547,
+      "certified": 6444,
+      "review": 506,
       "withdrawn": 295,
       "denied": 60,
       "rfi": 237,
       "status": "done",
-      "processedPct": 88.7,
+      "processedPct": 89.2,
       "onHold": 9,
       "other": 4
     },
     {
       "label": "May '26",
       "total": 8147,
-      "certified": 2739,
-      "review": 4716,
+      "certified": 2916,
+      "review": 4538,
       "withdrawn": 364,
-      "denied": 14,
+      "denied": 15,
       "rfi": 75,
       "status": "active",
-      "processedPct": 34.7,
+      "processedPct": 36.9,
       "onHold": 236,
       "other": 3,
-      "dolDay": 35,
-      "dolDays": 100
+      "dolDay": 37,
+      "dolDays": 100,
+      "todayProcessed": 40,
+      "todayDecisions": 40
     },
     {
       "label": "Jun '26",
@@ -1725,25 +1727,27 @@ window.DASHBOARD_DATA = {
     },
     {
       "date": "2026-12-18",
-      "total": 311,
-      "certified": 306,
+      "total": 490,
+      "certified": 484,
       "rfi": 2,
-      "denied": 2,
+      "denied": 3,
       "withdrawn": 1,
       "onHold": 0,
       "other": 0,
-      "decided": 311
+      "decided": 490,
+      "estimated": 179
     },
     {
       "date": "2026-12-19",
-      "total": 0,
-      "certified": 0,
+      "total": 40,
+      "certified": 40,
       "rfi": 0,
       "denied": 0,
       "withdrawn": 0,
       "onHold": 0,
       "other": 0,
-      "decided": 0
+      "decided": 40,
+      "estimated": 38
     }
   ],
   "rateWeeks": [
@@ -1870,25 +1874,31 @@ window.DASHBOARD_DATA = {
     },
     {
       "weekStart": "2026-12-14",
-      "total": 3824,
-      "certified": 3564,
+      "total": 4043,
+      "certified": 3782,
       "rfi": 156,
-      "denied": 100,
+      "denied": 101,
       "withdrawn": 4,
       "onHold": 0,
       "other": 0,
-      "decided": 3824,
+      "decided": 4043,
       "partial": true
     }
   ],
-  "outages": [],
+  "outages": [
+    {
+      "start": "2026-12-18 15:08",
+      "end": "2026-12-19 09:09",
+      "redistributed": 217
+    }
+  ],
   "statusDistribution": [
     {
       "tabKey": "active",
       "tabLabel": "Apr",
       "subtitle": "April 2026 filings \u00b7 7,542 total",
-      "certified": 6403,
-      "review": 547,
+      "certified": 6444,
+      "review": 506,
       "withdrawn": 295,
       "rfi": 237,
       "denied": 60,
@@ -1899,11 +1909,11 @@ window.DASHBOARD_DATA = {
       "tabKey": "next",
       "tabLabel": "May",
       "subtitle": "May 2026 filings \u00b7 7,908 total",
-      "certified": 2739,
-      "review": 4716,
+      "certified": 2916,
+      "review": 4538,
       "withdrawn": 364,
       "rfi": 75,
-      "denied": 14,
+      "denied": 15,
       "onHold": 236,
       "other": 3
     }
