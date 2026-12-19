@@ -23,16 +23,16 @@
   },
   "avgDays": {
     "current": 248,
-    "deltaFromLastMonth": -40,
+    "deltaFromLastMonth": -39,
     "certified": 245,
     "rfi": 264,
     "denied": 302,
     "trend90Day": -69,
     "windowDays": 30,
-    "sampleSize": 16517,
+    "sampleSize": 16482,
     "samples": {
-      "certified": 15244,
-      "rfi": 756,
+      "certified": 15218,
+      "rfi": 747,
       "denied": 517
     }
   },
@@ -63,7 +63,7 @@
     "day": 35,
     "daysInMonth": 100,
     "estFinish": "Jan 5",
-    "movementPerWeek": 8.0,
+    "movementPerWeek": 7.9,
     "casesRemaining": 4716,
     "casesOnHold": 236,
     "latestLetter": "W",
