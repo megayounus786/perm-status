@@ -1,33 +1,33 @@
 {
-  "bulletin_date": "December 2026",
-  "last_updated": "2026-11-27T14:01:35Z",
-  "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+  "bulletin_date": "January 2027",
+  "last_updated": "2026-12-22T23:01:01Z",
+  "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
   "final_action_dates": {
     "1st": {
       "all_other": "C",
-      "china": "01AUG23",
-      "india": "01FEB23",
+      "china": "01OCT23",
+      "india": "01JUN23",
       "mexico": "C",
       "philippines": "C"
     },
     "2nd": {
-      "all_other": "01APR25",
-      "china": "01OCT21",
-      "india": "01NOV13",
-      "mexico": "01APR25",
-      "philippines": "01APR25"
+      "all_other": "01JAN26",
+      "china": "01APR22",
+      "india": "01MAR14",
+      "mexico": "01JAN26",
+      "philippines": "01JAN26"
     },
     "3rd": {
-      "all_other": "15JUN24",
-      "china": "22JAN22",
-      "india": "22JAN14",
-      "mexico": "15JUN24",
-      "philippines": "15AUG23"
+      "all_other": "15AUG24",
+      "china": "22JUN23",
+      "india": "22MAY14",
+      "mexico": "15AUG24",
+      "philippines": "15NOV23"
     },
     "Other Workers": {
       "all_other": "01JUN22",
       "china": "01OCT19",
-      "india": "22JAN14",
+      "india": "22MAY14",
       "mexico": "01JUN22",
       "philippines": "01JAN22"
     },
@@ -47,8 +47,8 @@
     },
     "5th Unreserved": {
       "all_other": "C",
-      "china": "01JAN17",
-      "india": "01DEC23",
+      "china": "01JUN17",
+      "india": "01MAY24",
       "mexico": "C",
       "philippines": "C"
     },
@@ -83,24 +83,24 @@
       "philippines": "C"
     },
     "2nd": {
-      "all_other": "15MAR26",
+      "all_other": "15AUG26",
       "china": "01JAN23",
       "india": "15JAN15",
-      "mexico": "15MAR26",
-      "philippines": "15MAR26"
+      "mexico": "15AUG26",
+      "philippines": "15AUG26"
     },
     "3rd": {
-      "all_other": "01AUG24",
+      "all_other": "01NOV24",
       "china": "01APR24",
       "india": "15JAN15",
-      "mexico": "01AUG24",
+      "mexico": "01NOV24",
       "philippines": "01JAN24"
     },
     "Other Workers": {
-      "all_other": "01JUL22",
+      "all_other": "01SEP22",
       "china": "01OCT20",
       "india": "15JAN15",
-      "mexico": "01JUL22",
+      "mexico": "01SEP22",
       "philippines": "01JUN22"
     },
     "4th": {
@@ -120,7 +120,7 @@
     "5th Unreserved": {
       "all_other": "C",
       "china": "01MAR21",
-      "india": "01MAY24",
+      "india": "01MAY25",
       "mexico": "C",
       "philippines": "C"
     },

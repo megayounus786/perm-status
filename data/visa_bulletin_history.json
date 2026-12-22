@@ -1,6 +1,157 @@
 {
-  "last_updated": "2026-11-27T14:01:35Z",
+  "last_updated": "2026-12-22T23:01:01Z",
   "months": [
+    {
+      "bulletin_date": "January 2027",
+      "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+      "source": "dos_live",
+      "fetch_method": "nodriver",
+      "fetched_at": "2026-12-22T23:01:01Z",
+      "final_action_dates": {
+        "1st": {
+          "all_other": "C",
+          "china": "01OCT23",
+          "india": "01JUN23",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "2nd": {
+          "all_other": "01JAN26",
+          "china": "01APR22",
+          "india": "01MAR14",
+          "mexico": "01JAN26",
+          "philippines": "01JAN26"
+        },
+        "3rd": {
+          "all_other": "15AUG24",
+          "china": "22JUN23",
+          "india": "22MAY14",
+          "mexico": "15AUG24",
+          "philippines": "15NOV23"
+        },
+        "Other Workers": {
+          "all_other": "01JUN22",
+          "china": "01OCT19",
+          "india": "22MAY14",
+          "mexico": "01JUN22",
+          "philippines": "01JAN22"
+        },
+        "4th": {
+          "all_other": "15DEC22",
+          "china": "15DEC22",
+          "india": "15DEC22",
+          "mexico": "15DEC22",
+          "philippines": "15DEC22"
+        },
+        "Certain Religious Workers": {
+          "all_other": "15DEC22",
+          "china": "15DEC22",
+          "india": "15DEC22",
+          "mexico": "15DEC22",
+          "philippines": "15DEC22"
+        },
+        "5th Unreserved": {
+          "all_other": "C",
+          "china": "01JUN17",
+          "india": "01MAY24",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "5th Set Aside Rural": {
+          "all_other": "C",
+          "china": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "5th Set Aside High Unemployment": {
+          "all_other": "C",
+          "china": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "5th Set Aside Infrastructure": {
+          "all_other": "C",
+          "china": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        }
+      },
+      "dates_for_filing": {
+        "1st": {
+          "all_other": "C",
+          "china": "01JUL24",
+          "india": "01JUL24",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "2nd": {
+          "all_other": "15AUG26",
+          "china": "01JAN23",
+          "india": "15JAN15",
+          "mexico": "15AUG26",
+          "philippines": "15AUG26"
+        },
+        "3rd": {
+          "all_other": "01NOV24",
+          "china": "01APR24",
+          "india": "15JAN15",
+          "mexico": "01NOV24",
+          "philippines": "01JAN24"
+        },
+        "Other Workers": {
+          "all_other": "01SEP22",
+          "china": "01OCT20",
+          "india": "15JAN15",
+          "mexico": "01SEP22",
+          "philippines": "01JUN22"
+        },
+        "4th": {
+          "all_other": "01JAN25",
+          "china": "01JAN25",
+          "india": "01JAN25",
+          "mexico": "01JAN25",
+          "philippines": "01JAN25"
+        },
+        "Certain Religious Workers": {
+          "all_other": "01JAN25",
+          "china": "01JAN25",
+          "india": "01JAN25",
+          "mexico": "01JAN25",
+          "philippines": "01JAN25"
+        },
+        "5th Unreserved": {
+          "all_other": "C",
+          "china": "01MAR21",
+          "india": "01MAY25",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "5th Set Aside Rural": {
+          "all_other": "C",
+          "china": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "5th Set Aside High Unemployment": {
+          "all_other": "C",
+          "china": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        },
+        "5th Set Aside Infrastructure": {
+          "all_other": "C",
+          "china": "C",
+          "india": "C",
+          "mexico": "C",
+          "philippines": "C"
+        }
+      }
+    },
     {
       "bulletin_date": "December 2026",
       "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
