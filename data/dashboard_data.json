@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:18:04-05:00",
+  "updatedAt": "2026-12-25T18:18:36-05:00",
   "backlog": {
     "total": 68871,
     "onHold": 2488,
@@ -27,11 +27,11 @@
     "certified": 238,
     "rfi": 256,
     "denied": 295,
-    "trend90Day": -67,
+    "trend90Day": -66,
     "windowDays": 30,
-    "sampleSize": 14789,
+    "sampleSize": 14756,
     "samples": {
-      "certified": 13672,
+      "certified": 13639,
       "rfi": 639,
       "denied": 478
     }
