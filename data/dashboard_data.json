@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T23:48:19-05:00",
+  "updatedAt": "2026-12-25T07:00:00-05:00",
   "backlog": {
-    "total": 68595,
+    "total": 68871,
     "onHold": 2488,
-    "startOfMonth": 73046,
+    "startOfMonth": 73042,
     "thisMonth": {
       "name": "Dec 2026",
       "processed": 13592,
-      "intake": 9141,
+      "intake": 9421,
       "onHold": 0,
       "other": 1,
       "decided": 13591
@@ -29,11 +29,11 @@
     "denied": 295,
     "trend90Day": -67,
     "windowDays": 30,
-    "sampleSize": 15139,
+    "sampleSize": 15126,
     "samples": {
-      "certified": 13993,
-      "rfi": 648,
-      "denied": 498
+      "certified": 13983,
+      "rfi": 647,
+      "denied": 496
     }
   },
   "today": {
@@ -47,14 +47,14 @@
     "other": 0,
     "decided": 0,
     "yesterday": {
-      "total": 357,
-      "certified": 321,
-      "rfi": 20,
-      "denied": 16,
+      "total": 0,
+      "certified": 0,
+      "rfi": 0,
+      "denied": 0,
       "withdrawn": 0,
       "onHold": 0,
       "other": 0,
-      "decided": 357
+      "decided": 0
     }
   },
   "dol": {
@@ -62,8 +62,8 @@
     "monthFull": "May",
     "day": 58,
     "daysInMonth": 100,
-    "estFinish": "Jan 5",
-    "movementPerWeek": 8.0,
+    "estFinish": "Jan 6",
+    "movementPerWeek": 7.8,
     "casesRemaining": 2857,
     "casesOnHold": 236,
     "latestLetter": "T",
@@ -399,10 +399,10 @@
     },
     {
       "label": "Dec '26",
-      "total": 9141,
+      "total": 9421,
       "certified": 0,
-      "review": 9065,
-      "withdrawn": 75,
+      "review": 9341,
+      "withdrawn": 79,
       "denied": 0,
       "rfi": 0,
       "status": "pending",
@@ -412,17 +412,6 @@
     }
   ],
   "rateDays": [
-    {
-      "date": "2026-11-25",
-      "total": 393,
-      "certified": 364,
-      "rfi": 9,
-      "denied": 20,
-      "withdrawn": 0,
-      "onHold": 0,
-      "other": 0,
-      "decided": 393
-    },
     {
       "date": "2026-11-26",
       "total": 0,
@@ -735,6 +724,17 @@
     },
     {
       "date": "2026-12-24",
+      "total": 0,
+      "certified": 0,
+      "rfi": 0,
+      "denied": 0,
+      "withdrawn": 0,
+      "onHold": 0,
+      "other": 0,
+      "decided": 0
+    },
+    {
+      "date": "2026-12-25",
       "total": 0,
       "certified": 0,
       "rfi": 0,
