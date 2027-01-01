@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:18:46-05:00",
+  "updatedAt": "2027-01-01T18:19:03-05:00",
   "backlog": {
     "total": 68250,
     "onHold": 2488,
@@ -25,15 +25,15 @@
     "current": 237,
     "deltaFromLastMonth": -37,
     "certified": 234,
-    "rfi": 251,
-    "denied": 290,
+    "rfi": 250,
+    "denied": 289,
     "trend90Day": -66,
     "windowDays": 30,
-    "sampleSize": 13937,
+    "sampleSize": 13742,
     "samples": {
-      "certified": 12874,
-      "rfi": 617,
-      "denied": 446
+      "certified": 12706,
+      "rfi": 602,
+      "denied": 434
     }
   },
   "today": {
